@@ -4,3 +4,4 @@
 1. [SSH(2): Accessing Hadoop servers](https://github.com/amanabhishk/hadoop_guide/wiki/SSH(2):-Getting-on-Hadoop-server)
 1. [Submitting a job](https://github.com/amanabhishk/hadoop_guide/wiki/Submitting-a-job)
 1. [Getting the output](https://github.com/amanabhishk/hadoop_guide/wiki/Getting-the-output)
+1. [More Stuff](https://github.com/amanabhishk/hadoop_guide/wiki/More-Stuff:-Useful-Commands-Scripts)
