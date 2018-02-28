@@ -13,5 +13,5 @@ Note:
 ### Move the output to your computer
 
 1. Open terminal on your laptop and navigate into the directory where you want the output to be.
-1. `scp username@tdc1.cs.wisc.edu:~/gun.csv .` where `username` is your username.
-1. The csv file should be on your laptop! Check with `ls`.
+1. `scp username@tdc1.cs.wisc.edu:~/gun.csv .` (note the period at the end) where `username` is your username.
+1. The csv file should be on your laptop! Check with `ls`. Open it with some editor. It will be scrambled and columns won't be labelled, but the name of this wiki is *Hadoop guide* so you're on your own now. Bye.
