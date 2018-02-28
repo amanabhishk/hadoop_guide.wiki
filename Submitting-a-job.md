@@ -7,7 +7,7 @@ All of the steps in this section are to be done locally on your computer, and no
 1. Change `your_username_goes_here` in the top of that file to your own username (like `aabhishek`). If you skim this file you would notice that it will look in the table (database) `gh_rc2` for the keyword `gun` on June 6, 2014. More on the contents of this script later.
 1. Place [this script](https://raw.githubusercontent.com/amanabhishk/hadoop_guide/master/hsubmit) in the same folder. *Do not worry about the extension - there should be no extension*.
 1. Open the script in some text editor - TextEdit/Sublime Text on Mac would work. Here too, change `your_username_goes_here` to your own username (like `aabhishek`). There is only one place - line 13 - which you will be editing in this step.
-1. Back in your terminal, enter this `chmod +x hsubmit`. This gives the computer the permission to run `hsubmit` as a script. 
+1. Back in your terminal, enter `chmod +x hsubmit`. This gives the computer the permission to run `hsubmit` as a script. 
 
 All the steps in this section need to be done just once - that is why it is titled "Setup". Now you are set to submit jobs. Next section would describe how to submit a simple job, and this is the part that you will be repeating.
 
