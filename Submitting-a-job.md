@@ -13,7 +13,7 @@ All the steps in this section need to be done just once - that is why it is titl
 
 ### Submitting the job
 
-1. From your terminal on *your* computer, move into the directory which you created earlier (`exit` from `cs` or `hadoop` server if you are floating in them. 
+1. From your terminal on *your* computer, move into the directory which you created earlier (`exit` from `cs` or `hadoop` server if you are floating in them). 
 1. Enter `./hsubmit test.sql` in your terminal.
 1. You will be asked to enter your password twice. That is okay - the first time it copies the `SQL` file to the cs server, and the second time it runs that `SQL` script from the hadoop server.
 1. You would see some output, which would look like [this](https://raw.githubusercontent.com/amanabhishk/hadoop_guide/master/sample_output.txt).
