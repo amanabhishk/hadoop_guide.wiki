@@ -1,3 +1,5 @@
+## Useful Commands/Scripts
+
 ### `groupmerge` usage
 
 `[user@hadoop1]$ groupmerge DIR FILE_PREFIX MAX`
@@ -8,15 +10,23 @@
 
 `MAX`: maximum number of the changing part of file 
 
-example: to iterate over `hadoop fs -getmerge output/part[x] part[x].csv`, where `x` is from 1 to 8, use 
+example: to iterate over `hadoop fs -getmerge output/part[x] part[x].csv`, where `x` is from 3 to 8, use 
 
-`getmerge output part 8` 
+`getmerge output part 3 8` 
+
+### `hsubmit` usage
+
+`$ hsubmit script.sql`
 
 ### Miscellaneous
 
 Random sampling a table: `from gh_rc TABLESAMPLE (10 PERCENT)`
 
 `hadoop fs -rm -r -skipTrash directory_to_delete`
+
+To list running jobs `mapred job -list`
+
+To kill a running job `mapred job -kill {jobID}`
 
 Display storage status `hadoop fs -df -h`
 
@@ -56,49 +66,30 @@ https://hadoop.apache.org/docs/current/hadoop-project-dist/hadoop-common/FileSys
 	$ hdfs dfs -ls /user/ahanna/gh*
 
 	Found 2 items
-
 	-rw-r--r--   2 ahanna hadoop   1699758080 2014-02-16 18:44 /user/ahanna/gh/gh.20120208.json.gz
-
 	-rw-r--r--   2 ahanna hadoop 149444872392 2014-03-21 20:45 /user/ahanna/gh/gh.20140320.json
-
-	Found 4 items
-
-	drwxr-xr-x   - ahanna hadoop            0 2016-07-18 23:49 /user/ahanna/gh_raw/year=2013
-
-	drwxr-xr-x   - ahanna hadoop            0 2016-07-23 07:22 /user/ahanna/gh_raw/year=2014
-
-	drwxr-xr-x   - ahanna hadoop            0 2016-12-02 01:22 /user/ahanna/gh_raw/year=2016
-
-	drwxr-xr-x   - ahanna hadoop            0 2017-10-02 01:14 /user/ahanna/gh_raw/year=2017
-
-	Found 2 items
-
-	drwxr-xr-x   - ahanna hadoop            0 2014-03-16 13:06 /user/ahanna/gh_rc/year=2012
-
-	drwxr-xr-x   - ahanna hadoop            0 2014-04-17 13:40 /user/ahanna/gh_rc/year=2013
-
 	Found 5 items
-
+	drwxr-xr-x   - ahanna hadoop            0 2016-07-18 23:49 /user/ahanna/gh_raw/year=2013
+	drwxr-xr-x   - ahanna hadoop            0 2016-07-23 07:22 /user/ahanna/gh_raw/year=2014
+	drwxr-xr-x   - ahanna hadoop            0 2016-12-02 01:22 /user/ahanna/gh_raw/year=2016
+	drwxr-xr-x   - ahanna hadoop            0 2017-12-02 01:30 /user/ahanna/gh_raw/year=2017
+	drwxr-xr-x   - ahanna hadoop            0 2018-03-02 01:35 /user/ahanna/gh_raw/year=2018
+	Found 2 items
+	drwxr-xr-x   - ahanna hadoop            0 2014-03-16 13:06 /user/ahanna/gh_rc/year=2012
+	drwxr-xr-x   - ahanna hadoop            0 2014-04-17 13:40 /user/ahanna/gh_rc/year=2013
+	Found 6 items
 	drwxr-xr-x   - ahanna hadoop            0 2014-04-28 16:24 /user/ahanna/gh_rc2/year=2013
-
 	drwxr-xr-x   - ahanna hadoop            0 2016-07-23 07:27 /user/ahanna/gh_rc2/year=2014
-
 	drwxr-xr-x   - ahanna hadoop            0 2016-02-09 15:32 /user/ahanna/gh_rc2/year=2015
-
 	drwxr-xr-x   - ahanna hadoop            0 2016-12-02 01:26 /user/ahanna/gh_rc2/year=2016
-
 	drwxr-xr-x   - ahanna hadoop            0 2017-07-24 15:05 /user/ahanna/gh_rc2/year=2017
-
-	Found 2 items
-
+	drwxr-xr-x   - ahanna hadoop            0 2018-01-17 11:29 /user/ahanna/gh_rc2/year=2018
+	Found 3 items
 	drwxr-xr-x   - ahanna hadoop            0 2017-03-17 15:54 /user/ahanna/gh_rc3/year=2016
-
-	drwxr-xr-x   - ahanna hadoop            0 2017-10-02 01:16 /user/ahanna/gh_rc3/year=2017
-
+	drwxr-xr-x   - ahanna hadoop            0 2017-12-02 01:39 /user/ahanna/gh_rc3/year=2017
+	drwxr-xr-x   - ahanna hadoop            0 2018-03-02 01:39 /user/ahanna/gh_rc3/year=2018
 	Found 2 items
-
 	drwxr-xr-x   - ahanna hadoop            0 2017-03-17 15:50 /user/ahanna/gh_rc3_raw/year=2016
-
 	drwxr-xr-x   - ahanna hadoop            0 2017-03-07 14:23 /user/ahanna/gh_rc3_raw/year=2017
 
 **Note** For the same years appearing in multiple tables there is no difference, just a bug fux or a follow up on changed Twitter API. But `gh_rc3` adds a field for quoted tweets. Replace `retweeted_status` with `quoted_status`.
@@ -174,8 +165,3 @@ not being able to `ssh hadoop1` `ssh hadoop2`
 	Job 0:  HDFS Read: 0 HDFS Write: 0 FAIL
 
 	Total MapReduce CPU Time Spent: 0 msec
-
-
-
-
-
