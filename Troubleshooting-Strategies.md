@@ -24,3 +24,7 @@ The file `screenlog.0` on the cs server contains the output when the job is subm
 ## Server-end Issues
 
 If you cannot do `ssh hadoop1` and its not an issue of not have permissions, then contact cs helpdesk. If there are some errors which look strange, let me know - these could be server-end issues too.
+
+## Short Example Scripts
+
+Looking at [these](https://github.com/amanabhishk/hadoop_guide/tree/master/examples) might be useful if you are confused about something.
