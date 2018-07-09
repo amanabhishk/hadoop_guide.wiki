@@ -6,4 +6,4 @@
 1. [Getting the output](https://github.com/amanabhishk/hadoop_guide/wiki/Getting-the-output)
 1. [Writing a SQL Script](https://github.com/amanabhishk/hadoop_guide/wiki/Writing-a-SQL-Script)
 1. [Managing a Running Job](https://github.com/amanabhishk/hadoop_guide/wiki/Managing-a-Running-Job)
-1. [More Stuff](https://github.com/amanabhishk/hadoop_guide/wiki/More-Stuff:-Useful-Commands-Scripts)
+1. [Troubleshooting Strategies](https://github.com/amanabhishk/hadoop_guide/wiki/Troubleshooting-Strategies)
