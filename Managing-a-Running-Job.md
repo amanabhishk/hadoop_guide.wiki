@@ -17,7 +17,7 @@ Once you submit a job and start seeing something like:
 
  you can either close your terminal window (that will not kill the job) or press <kbd>Ctrl</kbd> + <kbd>a</kbd> followed by <kbd>d</kbd>. Essentially, once the job is submitted the way in which you close things doesn't matter. The job is not running on your laptop, so you can close that too unless you want to see the percent completion and you know that the job won't take that long.
 
-## Checking if the Job is Running or is Complete
+## Checking if the Job is running or is complete
 
 You can ssh into hadoop and check if your job is running by doing:
 
@@ -36,3 +36,19 @@ Which would show you something like:
 This shows that 3 jobs are running right now, from 2 users (`aabhishek` and `ahanna`). It is good practice to keep track of your job number when you are running more than one. 
 
 If doing `mapred job -list` does not list your job, it could mean that your job completed or crashed. In the former case, you would be able to see the output you expect by doing `hadoop fs -ls`, and in the latter you won't see anything.
+
+## Terminating a running Job
+
+You need the `JobID` of the job you want to terminate. This can be obtained from `mapred job -list`. For example:
+
+    $ mapred job -list
+    
+    3 jobs currently running
+    JobId	State	StartTime	UserName	Priority	SchedulingInfo
+    job_201804201535_0452	1	1529536111893	aabhishek	NORMAL	NA
+    job_201804201535_0455	1	1529616541563	aabhishek	NORMAL	NA
+    job_201804201535_0498	4	1530079836201	ahanna	        NORMAL	NA
+
+To terminate the job at the top, I should do:
+
+`mapred job -kill job_201804201535_0452`
