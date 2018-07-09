@@ -76,3 +76,7 @@ If you want to select two tables (for 2013, for instance), you would have to wri
 This is the part where you specify what you are searching for. Here are some [examples](https://github.com/amanabhishk/hadoop_guide/tree/master/examples) which I think are quite self explanatory. Remember that using brackets is a good idea whenever you are unsure of the ordering. For example:
 
 `(x AND y) OR z` would compute `(x AND y)` first, and then do the rest. In comparison, `x AND y OR z` is "riskier", unless you remember the default ordering of operators. Please let me know if this part is unclear.
+
+# Using the same SQL file for Multiple Jobs
+
+You can submit multiple jobs that would run consecutively in a single file. For example, see [this](https://github.com/amanabhishk/hadoop_guide/blob/master/examples/numeric_id.sql). There are two jobs in that file called `job1` and `job2`. The only thing to keep in mind while doing is that a semicolon `;` should separate the jobs, as you would notice at the end of line 5.
