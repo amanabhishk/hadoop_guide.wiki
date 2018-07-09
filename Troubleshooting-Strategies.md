@@ -15,7 +15,7 @@ If there is an error in the syntax of your SQL file, you would get to know right
     2018-02-16 13:35:55,511 Stage-1 map = 11%,  reduce = 0%
     2018-02-16 13:35:56,524 Stage-1 map = 17%, reduce = 0%, Cumulative CPU 52.29 sec
 
-Instead, all output from your terminal would disappear and you would see the message `screen is terminating`. This means there is a mistake somewhere in the SQL file.
+Instead, all output from your terminal would disappear and you would see the message `screen is terminating`. This means there is a mistake somewhere in the SQL file. This is probably the easiest bug to fix because the job never runs to begins with. **For other cases where the job is submitted, was running, but later it doesn't show up in `mapred job -list` and neither is there any output, see below**.
 
 ## Checking Output Log
 
