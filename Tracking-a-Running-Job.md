@@ -1,4 +1,4 @@
-# "Exiting" from a Submitted Job
+## "Exiting" from a Submitted Job
 
 Once you submit a job and start seeing something like:
 
@@ -17,7 +17,7 @@ Once you submit a job and start seeing something like:
 
  you can either close your terminal window (that will not kill the job) or press <kbd>Ctrl</kbd> + <kbd>a</kbd> followed by <kbd>d</kbd>. Essentially, once the job is submitted the way in which you close things doesn't matter. The job is not running on your laptop, so you can close that too unless you want to see the percent completion and you know that the job won't take that long.
 
-# Checking if the Job is Running or is Complete
+## Checking if the Job is Running or is Complete
 
 You can ssh into hadoop and check if your job is running by doing:
 
