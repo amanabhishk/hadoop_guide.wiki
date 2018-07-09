@@ -3,7 +3,7 @@
 ***
 
 
-# Specifying Job Output
+## Specifying Job Output
 
 The first line in any SQL file is something like:
 
@@ -18,7 +18,7 @@ When you write a new script, you should change the file name to something descri
 `hadoop fs -rm -r -skipTrash this_file`
 
 
-# Selecting Fields from the Tables
+## Selecting Fields from the Tables
 
 The second thing in a SQL file is this:
 
@@ -28,7 +28,7 @@ Which would be in a single line or multiple (like [this](https://github.com/aman
 
 This line tells hadoop what fields we are interested in - and the fields specified above and in example files are in fact all the available fields in our dataset so you won't have to modify anything.
 
-# Specifying the "table"
+## Specifying the "table"
 
 Data on hadoop exists in different "tables" (files). Which years' data is in which table could change (Alex maintains this so its up to her), but it changes rarely. To get information regarding this, you can do 
 
@@ -71,12 +71,12 @@ The tables that we are interested in are everything except the ones that have `r
 
 If you want to select two tables (for 2013, for instance), you would have to write everything twice (like [here](https://github.com/amanabhishk/hadoop_guide/blob/master/examples/numeric_id.sql)). There is no way to select two tables at once (that I know of).
 
-# Specifying the Search Parameters
+## Specifying the Search Parameters
 
 This is the part where you specify what you are searching for. Here are some [examples](https://github.com/amanabhishk/hadoop_guide/tree/master/examples) which I think are quite self explanatory. Remember that using brackets is a good idea whenever you are unsure of the ordering. For example:
 
 `(x AND y) OR z` would compute `(x AND y)` first, and then do the rest. In comparison, `x AND y OR z` is "riskier", unless you remember the default ordering of operators. Please let me know if this part is unclear.
 
-# Using the same SQL file for Multiple Jobs
+## Using the same SQL file for Multiple Jobs
 
 You can submit multiple jobs that would run consecutively in a single file. For example, see [this](https://github.com/amanabhishk/hadoop_guide/blob/master/examples/numeric_id.sql). There are two jobs in that file called `job1` and `job2`. The only thing to keep in mind while doing is that a semicolon `;` should separate the jobs, as you would notice at the end of line 5.
