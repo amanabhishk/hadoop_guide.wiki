@@ -5,4 +5,5 @@
 1. [Submitting a job](https://github.com/amanabhishk/hadoop_guide/wiki/Submitting-a-job)
 1. [Getting the output](https://github.com/amanabhishk/hadoop_guide/wiki/Getting-the-output)
 1. [Writing a SQL Script](https://github.com/amanabhishk/hadoop_guide/wiki/Writing-a-SQL-Script)
+1. [Tracking a Running Job](https://github.com/amanabhishk/hadoop_guide/wiki/Tracking-a-Running-Job)
 1. [More Stuff](https://github.com/amanabhishk/hadoop_guide/wiki/More-Stuff:-Useful-Commands-Scripts)
